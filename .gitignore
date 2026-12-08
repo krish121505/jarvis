@@ -1,0 +1,35 @@
+# Secrets and personal data: never commit
+.env
+credentials.json
+token.json
+gmail_token.json
+jarvis_google_login.json
+profile.json
+contacts.json
+outreach_config.json
+jarvis_facts.json
+jarvis_phone.json
+jarvis_usage.json
+jarvis_email_state.json
+jarvis_log.txt
+outreach_last.txt
+*.db
+jarvis_memory/
+canva/
+whatsapp_session/
+
+# Large / downloaded
+voices/*.onnx
+voices/*.onnx.json
+
+# Python / Node
+__pycache__/
+*.pyc
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+.venv/
+node_modules/
+jarvis-ui/dist/
+backup_before_personality/
